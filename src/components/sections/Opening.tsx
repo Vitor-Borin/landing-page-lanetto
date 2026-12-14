@@ -55,7 +55,7 @@ export default function Opening() {
                 Janeiro de 2027
               </p>
               <p className="mt-1 text-[15px] text-white/90">
-                Zed de Boulevard, Nova Odessa – SP
+                ZED Boulevard, Nova Odessa, SP
               </p>
               <Button
                 href={wppLink(MESSAGES.vaga)}
