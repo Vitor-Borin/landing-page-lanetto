@@ -8,6 +8,7 @@ import Differentials from "./sections/Differentials";
 import Plans from "./sections/Plans";
 import Opening from "./sections/Opening";
 import Footer from "./sections/Footer";
+import ConsentBanner from "./ui/ConsentBanner";
 
 export default function LanettoFitness() {
   const [galleryOpen, setGalleryOpen] = useState(false);
@@ -28,6 +29,7 @@ export default function LanettoFitness() {
           open={galleryOpen}
           onClose={() => setGalleryOpen(false)}
         />
+        <ConsentBanner />
       </div>
     </MotionConfig>
   );

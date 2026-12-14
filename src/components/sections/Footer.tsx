@@ -53,6 +53,26 @@ export default function Footer() {
           </SocialLink>
         </div>
       </div>
+      <div className="mx-auto mt-6 flex max-w-[1240px] flex-col items-center justify-between gap-3 text-center text-[11px] text-white/55 md:flex-row md:text-left">
+        <p>
+          L'ANETTO FITNESS LTDA · CNPJ 62.799.244/0001-33 · ZED Boulevard, Nova
+          Odessa, SP
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+          <a href="/privacidade.html" className="transition hover:text-white">
+            Política de privacidade
+          </a>
+          <button
+            type="button"
+            onClick={() =>
+              window.dispatchEvent(new Event("lanetto:abrir-cookies"))
+            }
+            className="transition hover:text-white"
+          >
+            Preferências de cookies
+          </button>
+        </div>
+      </div>
     </footer>
   );
 }

@@ -7,13 +7,13 @@ import { HERO_FEATURES, INSTAGRAM_URL } from "../../data/landing";
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#0b0710] text-white">
-      {/* Foto do casal (PHOTOS.hero em src/data/landing.tsx -> /casal-treinando.png) */}
+      {/* Foto do casal (/casal-treinando.webp) */}
       <div
         className="absolute inset-y-0 right-0 w-full md:w-[52%]"
         aria-hidden="true"
       >
         <img
-          src="/casal-treinando.png"
+          src="/casal-treinando.webp"
           alt="Casal treinando"
           loading="lazy"
           className="h-full w-full object-cover object-[center_25%]"
