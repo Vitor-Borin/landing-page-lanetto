@@ -4,7 +4,12 @@ import Icon from "../Icon";
 import Diagonals from "../ui/Diagonals";
 import Photo from "../ui/Photo";
 import WhatsAppIcon from "../ui/WhatsAppIcon";
-import { MESSAGES, PHOTOS } from "../../data/landing";
+import {
+  ADDRESS,
+  MESSAGES,
+  OPENING_DATE,
+  PHOTOS,
+} from "../../data/landing";
 import { wppLink } from "../../helpers/Helper";
 
 export default function Opening() {
@@ -52,10 +57,12 @@ export default function Opening() {
             <div>
               <p className="text-[17px] text-white/90">Inauguração em</p>
               <p className="mt-1 text-2xl font-semibold tracking-tight">
-                Janeiro de 2027
+                {OPENING_DATE}
               </p>
               <p className="mt-1 text-[15px] text-white/90">
-                ZED Boulevard, Nova Odessa, SP
+                {ADDRESS.place}, {ADDRESS.city}, {ADDRESS.state}
+                <br />
+                {ADDRESS.street}, {ADDRESS.district}
               </p>
               <Button
                 href={wppLink(MESSAGES.vaga)}

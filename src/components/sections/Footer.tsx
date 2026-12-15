@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import Logo from "../ui/Logo";
-import { INSTAGRAM_URL } from "../../data/landing";
+import { INSTAGRAM_URL, PHONE, WHATSAPP_NUMBER } from "../../data/landing";
 
 function SocialLink({
   href,
@@ -56,7 +56,13 @@ export default function Footer() {
       <div className="mx-auto mt-6 flex max-w-[1240px] flex-col items-center justify-between gap-3 text-center text-[11px] text-white/55 md:flex-row md:text-left">
         <p>
           L'ANETTO FITNESS LTDA · CNPJ 62.799.244/0001-33 · ZED Boulevard, Nova
-          Odessa, SP
+          Odessa, SP ·{" "}
+          <a
+            href={`tel:+${WHATSAPP_NUMBER}`}
+            className="whitespace-nowrap transition hover:text-white"
+          >
+            {PHONE}
+          </a>
         </p>
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
           <a href="/privacidade.html" className="transition hover:text-white">
