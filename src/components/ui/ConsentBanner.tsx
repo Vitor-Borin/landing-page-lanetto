@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 const STORAGE_KEY = "lanetto-consent";
 
@@ -38,13 +38,18 @@ function applyChoice(choice: Choice) {
   window.dataLayer?.push({ event: "consent_update", consent_choice: choice });
 }
 
+const subscribe = () => () => {};
+const needsChoice = () =>
+  !["granted", "denied"].includes(getSavedChoice() ?? "");
+
 export default function ConsentBanner() {
-  const [open, setOpen] = useState(
-    () => !["granted", "denied"].includes(getSavedChoice() ?? ""),
-  );
+  const pending = useSyncExternalStore(subscribe, needsChoice, () => false);
+  const [reopened, setReopened] = useState(false);
+  const [chosen, setChosen] = useState(false);
+  const open = reopened || (pending && !chosen);
 
   useEffect(() => {
-    const reopen = () => setOpen(true);
+    const reopen = () => setReopened(true);
     window.addEventListener("lanetto:abrir-cookies", reopen);
     return () => window.removeEventListener("lanetto:abrir-cookies", reopen);
   }, []);
@@ -53,7 +58,8 @@ export default function ConsentBanner() {
 
   const choose = (choice: Choice) => {
     applyChoice(choice);
-    setOpen(false);
+    setChosen(true);
+    setReopened(false);
   };
 
   return (

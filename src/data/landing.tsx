@@ -13,6 +13,19 @@ export const MESSAGES = {
 
 export const INSTAGRAM_URL = "https://www.instagram.com/lanettofitness/";
 
+export const ADDRESS = {
+  street: "Av. Carlos Botelho, 565",
+  place: "ZED Boulevard",
+  district: "Centro",
+  city: "Nova Odessa",
+  state: "SP",
+  postalCode: "13380-001",
+};
+
+export const PHONE = "(19) 99175-6620";
+
+export const OPENING_DATE = "Janeiro de 2027";
+
 export const MAP_EMBED_URL =
   "https://www.google.com/maps?q=Zed+de+Boulevard+Nova+Odessa+SP&output=embed";
 

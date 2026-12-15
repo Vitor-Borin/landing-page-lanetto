@@ -6,7 +6,13 @@
 export default function Logo({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2.5 ${className}`}>
-      <img src="/logo-white.png" alt="" className="h-11 w-auto sm:h-12" />
+      <img
+        src="/logo-white.webp"
+        alt=""
+        width={348}
+        height={144}
+        className="h-11 w-auto sm:h-12"
+      />
     </span>
   );
 }

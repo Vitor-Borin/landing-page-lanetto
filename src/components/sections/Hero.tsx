@@ -1,5 +1,4 @@
 import Button from "../ui/Button";
-import Reveal from "../Reveal";
 import Icon from "../Icon";
 import InstagramIcon from "../ui/InstagramIcon";
 import { HERO_FEATURES, INSTAGRAM_URL } from "../../data/landing";
@@ -15,7 +14,7 @@ export default function Hero() {
         <img
           src="/casal-treinando.webp"
           alt="Casal treinando"
-          loading="lazy"
+          fetchPriority="high"
           className="h-full w-full object-cover object-[center_25%]"
         />
         <div className="absolute inset-0 bg-[#0b0710]/60 md:bg-transparent" />
@@ -25,7 +24,7 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 mx-auto flex min-h-[600px] max-w-[1240px] flex-col justify-center px-6 pb-44 pt-36 md:min-h-[680px]">
-        <Reveal variant="fadeUp" className="max-w-[560px]">
+        <div className="hero-rise max-w-[560px]">
           <h1 className="text-[clamp(2.4rem,5.6vw,4rem)] font-semibold leading-[1.08] tracking-[-0.02em]">
             Seu movimento.
             <br />
@@ -65,7 +64,7 @@ export default function Hero() {
               Conheça a L'Anetto
             </Button>
           </div>
-        </Reveal>
+        </div>
       </div>
 
       {/* Faixa de benefícios */}

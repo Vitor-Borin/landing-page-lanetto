@@ -94,3 +94,19 @@ body {
     @apply absolute right-5 top-5 text-2xl leading-none text-slate-400 hover:text-white;
   }
 }
+
+@keyframes hero-rise {
+  from {
+    transform: translateY(32px);
+  }
+}
+
+.hero-rise {
+  animation: hero-rise 1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-rise {
+    animation: none;
+  }
+}
