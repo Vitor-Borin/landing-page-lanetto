@@ -342,6 +342,10 @@ export const BENEFITS: {
     values: { essential: true, plus: true, prime: true },
   },
   {
+    label: "Aulas de Yoga",
+    values: { essential: true, plus: true, prime: true },
+  },
+  {
     label: "Aulas coletivas inclusas",
     values: { essential: true, plus: true, prime: true },
   },
